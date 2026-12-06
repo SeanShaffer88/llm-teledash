@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>llm-teledash</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>llm-teledash</h1>
+    <div class="subtitle">Local LLM inference telemetry &middot; <span id="clock">--</span> &middot; <span id="status" class="pill">connecting</span></div>
+  </header>
+
+  <section id="cards" class="cards"></section>
+
+  <main class="grid">
+    <section class="panel">
+      <h2>Token throughput <span class="unit">tokens / sec</span></h2>
+      <canvas id="chart-tps" height="220"></canvas>
+    </section>
+    <section class="panel">
+      <h2>Context utilization <span class="unit">% of window</span></h2>
+      <canvas id="chart-context" height="220"></canvas>
+    </section>
+    <section class="panel">
+      <h2>Response latency <span class="unit">ms</span></h2>
+      <canvas id="chart-latency" height="220"></canvas>
+    </section>
+  </main>
+
+  <footer>Polling <code>/api/metrics</code> every second &middot; window: <span id="window">60</span>s</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
