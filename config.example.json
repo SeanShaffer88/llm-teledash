@@ -1,0 +1,16 @@
+{
+  "endpoints": [
+    {
+      "name": "ollama-local",
+      "url": "http://127.0.0.1:11434",
+      "model": "llama3.2",
+      "context_size": 8192
+    },
+    {
+      "name": "ollama-2",
+      "url": "http://127.0.0.1:11435",
+      "model": "qwen2.5",
+      "context_size": 32768
+    }
+  ]
+}
